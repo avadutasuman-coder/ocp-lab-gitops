@@ -3,4 +3,4 @@ kind: ConfigMap
 metadata: { name: hello-page }
 data:
   index.html: |
-    <h1>Hello from GitOps 2 Argo on ocp-test!</h1><p>Version 3</p>
+    <h1>Hello from GitOps on ocp-test!</h1><p>Version 2</p>
