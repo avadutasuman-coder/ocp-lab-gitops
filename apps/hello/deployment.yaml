@@ -1,0 +1,17 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: hello }
+spec:
+  replicas: 3
+  selector: { matchLabels: { app: hello } }
+  template:
+    metadata: { labels: { app: hello } }
+    spec:
+      containers:
+      - name: httpd
+        image: registry.access.redhat.com/ubi9/httpd-24
+        ports: [{ containerPort: 8080 }]
+        volumeMounts: [{ name: page, mountPath: /var/www/html }]
+      volumes:
+      - name: page
+        configMap: { name: hello-page }
