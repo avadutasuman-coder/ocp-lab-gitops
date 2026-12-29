@@ -9,7 +9,7 @@ spec:
     spec:
       containers:
       - name: web
-        image: quay-registry-quay-quay-enterprise.apps.hub.lab.suman.com/quayadmin/hello-web:54375d7ad19788098b9f8761a93fcb54e1397b41
+        image: quay-registry-quay-quay-enterprise.apps.hub.lab.suman.com/quayadmin/hello-web:c276ce019e1b2dedc909189b8160bd1149a92e92
         ports: [{ containerPort: 8080 }]
 ---
 apiVersion: v1
